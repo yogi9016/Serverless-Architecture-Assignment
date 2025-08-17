@@ -1,0 +1,16 @@
+{
+    "version": "0",
+    "id": "e98c99b7-4c80-853f-c83d-0d70b655f8ea",
+    "detail-type": "EC2 Instance State-change Notification",
+    "source": "aws.ec2",
+    "account": "975050024946",
+    "time": "2025-08-17T06:51:42Z",
+    "region": "ca-central-1",
+    "resources": [
+        "arn:aws:ec2:ca-central-1:975050024946:instance/i-0a613eaab85ed92c6"
+    ],
+    "detail": {
+        "instance-id": "i-0a613eaab85ed92c6",
+        "state": "running"
+    }
+}
